@@ -5,8 +5,10 @@ Bitácora de Trueno para registrar sodas y completar una ruta gastronómica por 
 Descomprima el ZIP y abra index.html en un navegador moderno. Indique el nombre de la soda, provincia, plato, nota y fecha. Elija un compa o «Fui solo», indique si volvería y pulse Registrar visita. Cada tarjeta permite marcar una favorita o borrar la visita con confirmación. El filtro cambia las tarjetas visibles, no el resumen global. Las visitas se conservan en el navegador y perfil usados; en modo privado se pierden al cerrar la sesión.
 
 ## Estructura
+## Estructura
 
-pasaporte-gallo-pinto/
+```text
+Practice12-Web/
 ├── index.html
 ├── README.md
 ├── css/
@@ -16,6 +18,7 @@ pasaporte-gallo-pinto/
     ├── api.js
     ├── ui.js
     └── app.js
+```
     
 - index.html: formulario, pasaporte y estructura semántica.
 - css/estilos.css: paleta, tipografía y diseño adaptable.
