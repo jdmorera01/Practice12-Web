@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es-CR">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Pasaporte Gallo Pinto</title>
+        <link rel="stylesheet" href="css/estilos.css" />
+        <script defer src="js/storage.js"></script>
+        <script defer src="js/api.js"></script>
+        <script defer src="js/ui.js"></script>
+        <script defer src="js/app.js"></script>
+    </head>
+    <body>
+        <header><span aria-hidden="true">✦</span> PASAPORTE GALLO PINTO <b>COSTA RICA · CR</b></header>
+        <main>
+            <div class="portada">
+                <div>
+                    <h1>Pasaporte<br /><em>Gallo Pinto</em></h1>
+                    <p>Siete provincias, una soda a la vez.</p>
+                </div>
+                <div class="sello" aria-hidden="true">RUTA TICA<br /><strong>🦥</strong><br />2031</div>
+            </div>
+            <div class="columnas">
+                <section>
+                    <h2>Registrar visita</h2>
+                    <form id="registro" novalidate>
+                        <label for="soda">Nombre de la soda</label>
+                        <input
+                            id="soda"
+                            name="soda"
+                            aria-describedby="soda-error"
+                            placeholder="Soda Doña Ana"
+                            required
+                            type="text"
+                        />
+                        <small id="soda-error" aria-live="polite"></small>
+                        <label for="provincia">Provincia</label>
+                        <select id="provincia" name="provincia" aria-describedby="provincia-error" required>
+                            <option value="">Elegí una provincia</option>
+                            <option>San José</option>
+                            <option>Alajuela</option>
+                            <option>Cartago</option>
+                            <option>Heredia</option>
+                            <option>Guanacaste</option>
+                            <option>Puntarenas</option>
+                            <option>Limón</option>
+                        </select>
+                        <small id="provincia-error" aria-live="polite"></small>
+                        <label for="plato">Plato que pidió</label>
+                        <input
+                            id="plato"
+                            name="plato"
+                            aria-describedby="plato-error"
+                            placeholder="Casado con pescado"
+                            required
+                            type="text"
+                        />
+                        <small id="plato-error" aria-live="polite"></small>
+                        <label for="nota">Calificación (1 a 5)</label>
+                        <input
+                            id="nota"
+                            name="nota"
+                            aria-describedby="nota-error"
+                            required
+                            type="number"
+                            min="1"
+                            max="5"
+                            step="1"
+                        />
+                        <small id="nota-error" aria-live="polite"></small>
+                        <label for="fecha">Fecha de la visita</label>
+                        <input id="fecha" name="fecha" aria-describedby="fecha-error" required type="date" />
+                        <small id="fecha-error" aria-live="polite"></small>
+                        <label for="compa">Compa de viaje</label
+                        ><select id="compa" name="compa" disabled>
+                            <option>Cargando compas...</option>
+                        </select>
+                        <small id="aviso" role="status"></small>
+                        <label><input name="volver" type="checkbox" /> ¿Volvería?</label>
+                        <button>Registrar visita →</button><small id="guardado" role="status"></small>
+                    </form>
+                </section>
+                <section>
+                    <h2>Mi pasaporte</h2>
+                    <div class="resumen">
+                        <div><strong id="total">0</strong>Sodas visitadas</div>
+                        <div><strong id="media">0,0</strong>Nota promedio</div>
+                        <div><strong id="cantidad">0 de 7</strong>Provincias selladas</div>
+                    </div>
+                    <p id="avance" role="status"></p>
+                    <div id="sellos" role="group" aria-label="Sellos por provincia"></div>
+                    <hr />
+                    <label for="filtro">Filtrar por provincia</label
+                    ><select id="filtro">
+                        <option value="">Todas</option>
+                        <option>San José</option>
+                        <option>Alajuela</option>
+                        <option>Cartago</option>
+                        <option>Heredia</option>
+                        <option>Guanacaste</option>
+                        <option>Puntarenas</option>
+                        <option>Limón</option>
+                    </select>
+                    <div id="tarjetas"></div>
+                </section>
+            </div>
+        </main>
+        <footer>Pasaporte Gallo Pinto · Costa Rica</footer>
+    </body>
+</html>
